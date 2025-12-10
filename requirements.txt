@@ -1,0 +1,7 @@
+numpy
+nltk
+pandas
+joblib
+emoji
+textblob
+scikit-learn==1.6.1
